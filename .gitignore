@@ -13,3 +13,5 @@
 *.elf
 *.csv
 !receiver/partitions.csv
+
+/,git/
