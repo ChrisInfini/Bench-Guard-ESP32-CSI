@@ -27,3 +27,7 @@ The Wi-Fi password and Blynk token are stored in the local SDK configuration and
 ## Attribution
 
 The sender is derived from Espressif's ESP-CSI example and retains its source notices. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+## Workbench and evaluation
+
+See the [workbench photo and evaluation results](docs/evaluation.md), including the binary confusion matrix.
