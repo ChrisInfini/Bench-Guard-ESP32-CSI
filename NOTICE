@@ -1,0 +1,4 @@
+The sender includes code from Espressif's ESP-CSI project:
+https://github.com/espressif/esp-csi
+Copyright 2025-2026 Espressif Systems (Shanghai) CO LTD
+Licensed under Apache License 2.0. Source notices are retained.
