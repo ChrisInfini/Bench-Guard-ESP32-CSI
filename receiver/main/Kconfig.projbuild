@@ -1,0 +1,17 @@
+menu "Bench Guard"
+    config BG_WIFI_SSID
+        string "Router SSID (router must use channel 11)"
+        default ""
+    config BG_WIFI_PASSWORD
+        string "Router password"
+        default ""
+    config BG_BLYNK_TOKEN
+        string "Blynk device auth token"
+        default ""
+    config BG_BLYNK_HOST
+        string "Blynk cloud hostname"
+        default "blynk.cloud"
+    config BG_EVENT
+        string "Blynk event code"
+        default "bench_tamper"
+endmenu

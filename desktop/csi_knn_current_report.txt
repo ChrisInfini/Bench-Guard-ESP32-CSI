@@ -1,0 +1,9 @@
+Five-round leave-one-round-out KNN validation: 85 recordings; k=5; no RSSI features.
+Ties are resolved by total distance to the tied labels' neighbors.
+
+Overall accuracy=51.8%
+Alert recall=67.3%
+False-alert rate=36.7%
+Exact object-label accuracy=45.5%
+TP/FN/FP/TN=37/18/11/19
+This remains experimental; validation uses five rounds from one session.
